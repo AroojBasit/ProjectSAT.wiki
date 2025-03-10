@@ -1,5 +1,7 @@
-# Concept Summary
+# Concept Summary and Art
 You’re playing in 1st person as the ghost/spirit/demon and you’ve been living in this house since forever. People move in and your goal is to scare them out of the house. Do it by moving objects around, making noises, or making yourself visible temporarily. 
+
+Animation and Art style: Mouthwashing, Frog detective, fears to fathom, babysitter bloodbath. 
 
 # Gameplay Type
 * 1st Person 
