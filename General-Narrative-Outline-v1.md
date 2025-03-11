@@ -67,3 +67,6 @@ Family is terrified and run away immediately, too impatient to wait and sleep an
 # End Screen
 
 The car drives by and from a low angle, the “SOLD” sticker falls off the “For Sale” sign with an indistinct shadow of us standing in the doorway in the background. (This implies that this isn’t the first time that it’s happened nor will it be the last time)
+
+# Area Map
+![image](https://github.com/user-attachments/assets/cf9dc837-9f74-44ee-8adf-cd6cdb5c1e9d)
