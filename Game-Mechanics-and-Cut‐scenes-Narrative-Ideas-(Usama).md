@@ -30,9 +30,24 @@ So these mechanics are referencing to chamcham's all the levels scenarios how th
 
 Since most of the things will be intractable that's fine but we don't want ALL things to be intractable because it will become a numb sensing point and click game so having some physic's based objects example like in level 1/2/3 you can throw things off the table breaking them, holding the ball midair and throwing it away, move things around when the father walks away etc this way the player don't get bored,  interact with environment to keep them engaged with it and just throw the physic based objects around or even at the tenants ;). We can further improve/change this later as well.
 
-2) ### _Powers?_: 
+2) ### _Powers_: 
 
-So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them. Most things come under interactions and only that's left is cold air/rotten smell, Whispering and physical form manifestation. I think all of these should be fine to make
+So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them. Most things come under interactions and only that's left is cold air/rotten smell, Whispering and physical form manifestation. I think all of these should be fine to make, as usual we can discuss to improve it or not.
 
+## For now these are all the ideas i have for the mechanics and movement for the game we add/remove/modify when we call.
 
 # **Narrative/Cut-scenes Ideas:**
+
+## Beginning:
+
+## Level 1:
+
+## Level 2:
+
+## Level 3:
+
+## Level 4:
+
+## Level 5:
+
+## Ending:
