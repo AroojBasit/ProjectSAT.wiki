@@ -34,7 +34,7 @@ Since most of the things will be intractable that's fine but we don't want ALL t
 
 So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them. Most things come under interactions and only that's left is cold air/rotten smell, Whispering and physical form manifestation. I think all of these should be fine to make, as usual we can discuss to improve it or not.
 
-## For now these are all the ideas i have for the mechanics and movement for the game we add/remove/modify when we call.
+For now these are all the ideas i have for the mechanics and movement for the game we add/remove/modify when we call.
 
 # **Narrative/Cut-scenes Ideas:**
 
