@@ -2,8 +2,8 @@ Yes i know, we will organize it later, just wanted to write down my thoughts fir
 
 **Game Mechanic Ideas:**
 
-_Movement:_
-
+_Movement:_                                                                                         {MS - Movement Speed}
+                                                                                                    {TBD - To Be Determined}
 1) WASD keys (Obviously):-
 
 Comment: The movement/movement speed will be dependent on the volume and space of the map, if we are going for a small/medium sized house (which most of them are) then i think having the speed in comparison to a 3 armor operator from R6 siege at walking speed approximately or slightly less and if its a big house then perhaps 2 speed R6 siege operator walking speed would be fine and from there we can fine tune it as a reference. There is also the starting speed and stopping speed to consider which should be adjusted to feel floaty since you are a ghost and have no tangible body parts to stop but it shouldn't feel clunky as well or off throwing we can fine tune it or change it as we see fit.
@@ -20,6 +20,15 @@ Comment: I don't think we need sprinting by referencing to the movement comment,
 
 Comment: Slow walking would be nice to have instead of sprinting so you can sneak up on the tenants to scare them and keybind can be "L Shift" and its not time consuming to implement this movement as it would only require us to reduce the MS on button click/hold.
 
-5) 
+_We can include other things once we discuss but i feel like this much movement will be applicable for us to complete and work on._
+
+**Other Mechanics:**
+
+So these mechanics are referencing to chamcham's all the levels scenarios how they play out while some will be level specific mechanics and some my own ideas mixed in it.
+
+1) _Interactions/Intractable Objects_: Since most of the things will be intractable that's fine but we don't want ALL things to be intractable because it will become a numb sensing point and click game so having some physic's based objects example like in level 1/2/3 you can throw things off the table breaking them, holding the ball midair and throwing it away, move things around when the father walks away etc this way the player don't get bored,  interact with environment to keep them engaged with it and just throw the physic based objects around or even at the tenants ;). We can further improve/change this later as well.
+
+2) _Powers?_: So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them
+--------------*--------------*-----------------
 
 **Narrative/Cut-scenes Ideas:**
