@@ -32,7 +32,7 @@ Since most of the things will be intractable that's fine but we don't want ALL t
 
 2) ### _Powers?_: 
 
-So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them.
+So as the story progresses we restore our powers hence having some dedicated keybinds for each power would give us more control how we want to manage them. Most things come under interactions and only that's left is cold air/rotten smell, Whispering and physical form manifestation. I think all of these should be fine to make
 
 
 # **Narrative/Cut-scenes Ideas:**
