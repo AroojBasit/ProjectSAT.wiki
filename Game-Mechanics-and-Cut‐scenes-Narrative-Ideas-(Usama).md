@@ -26,7 +26,7 @@ _We can include other things once we discuss but i feel like this much movement 
 
 So these mechanics are referencing to chamcham's all the levels scenarios how they play out while some will be level specific mechanics and some my own ideas mixed in it.
 
-1) ### _Interactions/Intractable Objects_: 
+1) ### _Interactions/Interact-able Objects_: 
 
 Since most of the things will be intractable that's fine but we don't want ALL things to be intractable because it will become a numb sensing point and click game so having some physic's based objects example like in level 1/2/3 you can throw things off the table breaking them, holding the ball midair and throwing it away, move things around when the father walks away etc this way the player don't get bored,  interact with environment to keep them engaged with it and just throw the physic based objects around or even at the tenants ;). We can further improve/change this later as well.
 
